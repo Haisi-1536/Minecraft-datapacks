@@ -3,8 +3,7 @@
 
 这是一个为《我的世界》版本设计的顶级新手礼包数据包。当玩家首次加入服务器或世界时，系统会自动为其发放一套极其强大的顶级装备、武器、工具、食物和特殊物品，并伴有华丽的音效和粒子特效，旨在为玩家提供最顶级的开局体验。
 
-<img width="1920" height="1013" alt="2026-03-23_18 45 37" src="https://github.com/user-attachments/assets/e3da85e8-caf7-4c61-9451-b8c1d8a7423f" />
-
+<img width="855" height="519" alt="image" src="https://github.com/user-attachments/assets/f28fed8e-a2f9-49e3-8bd8-07b7c1d68e2e" />
 
 ## ✨ 主要功能
 
