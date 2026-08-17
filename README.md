@@ -61,7 +61,7 @@
 
 ## 💻 技术信息
 
-*   **游戏版本**：1.21.11
+*   **游戏版本**：1.21.11 - 26.1.2
 *   **数据包格式**：94 (兼容 71-99)
 *   **主要函数**：
     *   `init.mcfunction`：初始化计分板。
@@ -82,7 +82,7 @@
 
 *   **首次加载**：建议在加载数据包后，所有玩家重新进入世界或服务器，以确保计分板正确初始化。
 *   **命令权限**：数据包内的 `give` 命令需要服务器拥有给予物品的权限。在单人模式下，这会正常工作。
-*   **兼容性**：本数据包专为 **1.21.11** 版本设计，使用了该版本的物品组件（如 `attribute_modifiers`, `consumable` 等），在其他版本可能无法工作或导致错误。
+*   **兼容性**：本数据包专为 **26.1.2** 版本设计，使用了该版本的物品组件（如 `attribute_modifiers`, `consumable` 等），在其他版本可能无法工作或导致错误。
 *   **背包空间**：奖励物品数量较多，请确保玩家背包有足够的空间，否则物品可能会掉落在脚下。
 
 ## 📖 使用说明与命令参考
@@ -96,11 +96,11 @@
 ### 核心函数
 您也可以手动执行以下函数来管理奖励发放（需要管理员权限）：
 *   `/function joinreward:give_reward`：为**当前玩家**发放礼包。前提是该玩家的 `joinreward.given` 计分板值为 `0` 或空。
-*   `/function joinreward:rewards/armor`：单独发放全套护甲。
-*   `/function joinreward:rewards/food`：单独发放食物。
-*   `/function joinreward:rewards/special`：单独发放特殊物品（如图腾、烟花等）。
-*   `/function joinreward:rewards/tools`：单独发放工具。
-*   `/function joinreward:rewards/weapons`：单独发放武器。
+*   `/function joinreward:rewards/all`：武器装备工具全部 到指定 slot 槽位。
+*   `/function joinreward:rewards/outfit`：其它补给装备 例如：绿盔，金裤，皮靴，马恺等。
+*   `/function joinreward:rewards/supply`：补给 食物，图腾，烟花等。
+*   `/function joinreward:rewards/test`：测试。
+
 
 ### 常用命令参考
 
